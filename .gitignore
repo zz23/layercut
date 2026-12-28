@@ -1,0 +1,9 @@
+node_modules/
+coverage/
+dist/
+*.log
+*.tgz
+*.psd
+*.sketch
+.env*
+.DS_Store

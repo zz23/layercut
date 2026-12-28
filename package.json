@@ -1,0 +1,31 @@
+{
+  "name": "@zz23/layercut",
+  "version": "0.1.0",
+  "description": "Small framework-independent tools for image layers, pixel bounds and PNG slices.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node example/serve.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zz23/layercut.git"
+  },
+  "devDependencies": {
+    "ag-psd": "34.4.1",
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Layercut · 切图示例</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/demo.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Layercut</h1>
+      <span>切图示例</span>
+      <button id="open">打开文件</button>
+      <input type="file" hidden id="file" accept=".png,.jpg,.jpeg,.webp,.psd" />
+    </header>
+    <main>
+      <section aria-label="画布">
+        <div class="title"><strong id="name"></strong><span id="size"></span></div>
+        <div id="stage">
+          <canvas id="canvas" aria-label="拖动框选切图，或直接填写坐标"></canvas>
+        </div>
+        <p id="status" role="status">
+          拖动框选切图。支持 PNG、JPG、WebP 和基础 PSD，文件仅在本地处理。
+        </p>
+      </section>
+      <aside>
+        <h2>图层</h2>
+        <div id="layers"></div>
+        <h2>选区 <small>px</small></h2>
+        <form id="selection">
+          <div id="fields">
+            <label>X<input type="number" required min="0" name="x" /></label>
+            <label>Y<input type="number" required min="0" name="y" /></label>
+            <label>宽<input type="number" required min="1" name="width" /></label>
+            <label>高<input type="number" required min="1" name="height" /></label>
+          </div>
+          <button>应用选区</button><button type="button" id="all">全画布</button>
+        </form>
+        <h2>导出</h2>
+        <div class="actions">
+          <select id="scale" aria-label="导出倍率">
+            <option value="1">1×</option>
+            <option value="2">2×</option>
+            <option value="3">3×</option>
+          </select>
+          <button id="save">下载 PNG</button>
+        </div>
+        <p>点图层名称选中其范围。导出内容包含选区内所有可见图层。</p>
+      </aside>
+    </main>
+  </body>
+</html>
